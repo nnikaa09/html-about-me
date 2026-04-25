@@ -1,0 +1,50 @@
+/* Стилі для всієї сторінки */
+body {
+    background-color: #f4f7f6; /* Світло-сірий фон */
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Основний контейнер (ID) */
+#main-card {
+    background: white;
+    width: 600px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Навігація (Клас) */
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    margin: 0 15px;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+}
+
+/* Фото (Клас) */
+.profile-pic {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%; /* Робить фото круглим */
+    object-fit: cover;
+    border: 5px solid #eee;
+    margin: 20px 0;
+}
+
+/* Заголовки */
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
